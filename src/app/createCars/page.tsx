@@ -6,7 +6,7 @@ const createCarsPage = () => {
         <div>
 
             <form action={saveCar}>
-                <input type="text" name={'brand'} placeholder={'Enter brand'}/>
+                <input  type="text" name={'brand'} placeholder={'Enter brand'}/>
                 <input type="number" name={'price'} placeholder={'Enter price'}/>
                 <input type="number" name={'year'} placeholder={'Enter year'}/>
                 <button type="submit">Save</button>
