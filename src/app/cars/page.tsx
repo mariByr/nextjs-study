@@ -1,10 +1,18 @@
 import React from 'react';
 import {CarsList} from "@/components/cars/CarsList";
 
-const Homepage = async() => {
+
+type Props = {
+    searchParams: Promise<{ [key: string]: string | string[] | undefined }>
+}
+
+const Homepage = async({searchParams}:Props) => {
+    const params = await searchParams
+
     return (
         <div>
-           <CarsList/>
+           <CarsList searchParams={params}/>
+
         </div>
     );
 };

@@ -13,7 +13,7 @@ export async function GET(request: Request) {
     const limit = Number(searchParams.get("limit")) || 5;
 
     const cars = await fetch(
-        `http://185.69.152.209/carsAPI/v1/cars?page=${page}&limit=${limit}`
+        `http://185.69.152.209/carsAPI/v1/cars`,{cache: "no-cache"}
     ).then(res => res.json());
 
     return Response.json(cars);
